@@ -1,0 +1,117 @@
+/*CSS Working of a To Do App*/
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #8E8EE8;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 120px auto 0 auto;
+  max-width: 500px;
+}
+.stats-container{
+  background-color: white;
+  padding: 30px;
+  border-radius: 20px;
+  border: 2px solid purple;
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  width: 100%;
+}
+.details{
+  width: 100%;
+}
+#progressbar{
+  width: 100%;
+  height: 10px;
+  background-color: #E0B0FF;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+#progress{
+  width: 0;
+  height: 10px;
+  background-color: #BF40BF;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+#numbers{
+  width: 100px;
+  height: 100px;
+  background-color: #FF8AFF;
+  font-size: 30px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+form{
+  margin-top: 60px;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+}
+input{
+  background-color: white;
+  border: 1px solid purple;
+  padding: 16px;
+  flex: 1;
+  border-radius: 10px;
+  outline: none;
+}
+button{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FF8AFF;
+  font-size: 30px;
+  font-weight: bold;
+  border: none;
+}
+#task-list{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 30px;
+  width: 100%;
+  list-style: none;
+}
+.taskItems{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+.task{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.task input{
+  width: 20px;
+  height: 20px;
+}
+.completed p{
+  text-decoration: line-through;
+  color: purple;
+}
+.taskItems i{
+ width: 25px;
+ height: 25px;
+ color: purple;
+ margin: 0 10px;
+ cursor: pointer;
+}
